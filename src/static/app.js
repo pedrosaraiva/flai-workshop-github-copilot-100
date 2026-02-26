@@ -10,6 +10,44 @@ document.addEventListener("DOMContentLoaded", () => {
       const response = await fetch("/activities");
       const activities = await response.json();
 
+      // Add extra activities (sports, artistic, intellectual)
+      activities["Basketball"] = {
+        description: "Join a friendly basketball game. All skill levels welcome.",
+        schedule: "Saturday 10:00-12:00",
+        max_participants: 15,
+        participants: [],
+      };
+      activities["Swimming"] = {
+        description: "Group swimming session at the local pool.",
+        schedule: "Sunday 14:00-16:00",
+        max_participants: 10,
+        participants: [],
+      };
+      activities["Painting Workshop"] = {
+        description: "Express yourself with colors in our painting workshop.",
+        schedule: "Friday 18:00-20:00",
+        max_participants: 12,
+        participants: [],
+      };
+      activities["Photography Walk"] = {
+        description: "Explore the city and capture moments with your camera.",
+        schedule: "Saturday 16:00-18:00",
+        max_participants: 8,
+        participants: [],
+      };
+      activities["Chess Tournament"] = {
+        description: "Compete in a friendly chess tournament.",
+        schedule: "Sunday 10:00-13:00",
+        max_participants: 16,
+        participants: [],
+      };
+      activities["Book Club"] = {
+        description: "Discuss the latest book selection with fellow readers.",
+        schedule: "Thursday 19:00-20:30",
+        max_participants: 20,
+        participants: [],
+      };
+
       // Clear loading message
       activitiesList.innerHTML = "";
 
